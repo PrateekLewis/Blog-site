@@ -1,0 +1,14 @@
+{
+  "posts": {
+    "3": {
+      "id": "3",
+      "title": "hi",
+      "content": "aaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbb cccccccccccccccccccccccccc",
+      "category": "Technology",
+      "author_id": "1",
+      "author_name": "Prateek",
+      "date": "2025-11-22T19:33:02.941110"
+    }
+  },
+  "post_counter": 4
+}
